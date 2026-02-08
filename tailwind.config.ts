@@ -47,6 +47,16 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        // Electric Midnight theme colors
+        midnight: "#0A0E27",
+        "midnight-light": "#1a1f3a",
+        "accent-pink": "#FF007F",
+        "accent-pink-light": "#ff3399",
+        "accent-indigo": "#6366f1",
+      },
+      backdropBlur: {
+        xs: "2px",
+        glass: "15px",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -93,6 +103,11 @@ export default {
           "0%, 100%": { boxShadow: "0 0 20px hsl(190 80% 50% / 0.3)" },
           "50%": { boxShadow: "0 0 40px hsl(190 80% 50% / 0.6)" },
         },
+        // Electric Midnight animations
+        float: {
+          "0%, 100%": { transform: "translate(0, 0) scale(1)" },
+          "50%": { transform: "translate(50px, 50px) scale(1.1)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -102,6 +117,8 @@ export default {
         "scale-in": "scale-in 0.4s ease-out",
         "slide-in-right": "slide-in-right 0.3s ease-out",
         "glow": "glow 3s ease-in-out infinite",
+        // Electric Midnight animations
+        float: "float 20s infinite ease-in-out",
       },
     },
   },
